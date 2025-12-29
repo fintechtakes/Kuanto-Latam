@@ -1,0 +1,7 @@
+{
+  "name": "Kuanto - Remittance Comparison Engine",
+  "description": "A real-time price intelligence and ranking engine for finding the cheapest and fastest ways to send money globally.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
